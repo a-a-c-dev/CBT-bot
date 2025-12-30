@@ -11,10 +11,9 @@
     "test": "jest --config jest.config.js"
   },
   "engines": {
-      "node":"20.0.0",
-      "npm": "10.8.2"
-    }
-  ,
+    "node": "20.0.0",
+    "npm": "10.8.2"
+  },
   "dependencies": {
     "@langchain/community": "0.3.46",
     "@langchain/core": "0.3.58",
@@ -24,7 +23,7 @@
     "dotenv": "16.5.0",
     "express": "^5.1.0",
     "langchain": "0.3.28",
-    "next": "15.3.3",
+    "next": "15.3.8",
     "npx": "^10.2.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
